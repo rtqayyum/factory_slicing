@@ -1,0 +1,65 @@
+{
+  "scenarios": {
+    "bytes_002": {
+      "admitted": 12,
+      "changed_vs_reference": 2,
+      "dynamic": 3,
+      "admitted_and_test_pass": 8
+    },
+    "bytes_030": {
+      "admitted": 12,
+      "changed_vs_reference": 1,
+      "dynamic": 3,
+      "admitted_and_test_pass": 8
+    },
+    "escape_1": {
+      "admitted": 12,
+      "changed_vs_reference": 2,
+      "dynamic": 4,
+      "admitted_and_test_pass": 8
+    },
+    "escape_20": {
+      "admitted": 12,
+      "changed_vs_reference": 4,
+      "dynamic": 5,
+      "admitted_and_test_pass": 10
+    },
+    "reference": {
+      "admitted": 12,
+      "changed_vs_reference": 0,
+      "dynamic": 2,
+      "admitted_and_test_pass": 8
+    },
+    "strict_95_1": {
+      "admitted": 0,
+      "changed_vs_reference": 10,
+      "dynamic": 0,
+      "admitted_and_test_pass": 0
+    },
+    "timeout_0": {
+      "admitted": 12,
+      "changed_vs_reference": 1,
+      "dynamic": 3,
+      "admitted_and_test_pass": 8
+    },
+    "timeout_050": {
+      "admitted": 12,
+      "changed_vs_reference": 0,
+      "dynamic": 2,
+      "admitted_and_test_pass": 8
+    }
+  },
+  "simultaneous_critical": 2.785638508283005,
+  "main_family_counts": {
+    "all": {
+      "positive": 10,
+      "negative": 0,
+      "equal": 14
+    },
+    "static": {
+      "positive": 1,
+      "negative": 0,
+      "equal": 22
+    }
+  }
+}

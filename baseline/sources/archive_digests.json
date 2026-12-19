@@ -1,0 +1,12 @@
+{
+  "MANTA": {
+    "predictions.csv.gz": "0d8eed1e256471c098a228f33990cb0940365d2d4b36000a285734ec2fe8544b",
+    "runtime.csv.gz": "7240db942b577b61f9c308463828072c83b9686ae230012e6921ee62a0cdb555",
+    "schedules.csv": "6e89625afcadd0f785809823e7a44ebce15f91540b9750151ea72c3f61dc0cc7"
+  },
+  "Real-IAD": {
+    "predictions.csv.gz": "17e977d1aae8a1542db13f2763268c0f715c283f3d4d6fa6e86609fd5fe55d4a",
+    "runtime.csv.gz": "8196ac54de4f85b223d2dca71eee66946bea8455016a0a3289d52a5072b9d2d5",
+    "schedules.csv": "e11ffe88d4b1cfa948a672978a37ac2f440569c0ff7118d6c9d51b66866e5134"
+  }
+}

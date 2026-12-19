@@ -1,0 +1,26 @@
+{
+  "deadline_ms": 10,
+  "selected_policy_score_cutoff": 12,
+  "bootstrap_draws": 10000,
+  "selected": {
+    "source_sha256": "6697d264bb368d49b3a76fdba181a0a3f49bfa71d5b5bf7cfe44048e6ede85aa",
+    "comparisons_per_arm": 912,
+    "parts": 304,
+    "products": 38
+  },
+  "fixed_two": {
+    "source_sha256": "b626e19504409a90b0e39efe7981d255be5494538391f66aff62775813492e7e",
+    "comparisons_per_arm": 1200,
+    "parts": 400,
+    "products": 2,
+    "selected_policy_first_masks_on_these_products": {
+      "coffee_beans": 20,
+      "goji_berries": 17
+    },
+    "fixed_two_policy_first_mask": 3,
+    "absent_certificates": {
+      "eager": 0,
+      "staged": 3
+    }
+  }
+}

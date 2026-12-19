@@ -1,0 +1,8 @@
+{
+  "number_test_rows": 2400,
+  "scored_per_cell_per_arm": 120000,
+  "per_condition_arrivals_including_warmup": 140000,
+  "distinct_test_parts": 3794,
+  "test_file_sha256": "e825383760943b192c9802a5d3bc5d1a6954b1a86d606d581075b27461e3f509",
+  "freeze_receipt_sha256": "1800c6006dfa7f9a4928dd000dca377fcfcb677bc95c18703ea0f07d49113288"
+}

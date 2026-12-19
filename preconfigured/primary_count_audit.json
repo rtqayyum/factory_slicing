@@ -1,0 +1,67 @@
+{
+  "fresh_seeds": 40,
+  "held_out_rows": 2400,
+  "cells": 12,
+  "scored_presentations_per_cell_per_complete_arm": 120000,
+  "primary_cell": {
+    "rate_per_s": 1100,
+    "deadline_ms": 20,
+    "initial_command": "local"
+  },
+  "count_order": [
+    "n",
+    "good",
+    "bad",
+    "gr",
+    "br",
+    "to",
+    "nbytes"
+  ],
+  "primary_counts": {
+    "queue": [
+      120000,
+      57829,
+      62171,
+      53984,
+      1951,
+      4695,
+      22962280
+    ],
+    "mix": [
+      120000,
+      57829,
+      62171,
+      55111,
+      1987,
+      2395,
+      22485050
+    ],
+    "matched": [
+      120000,
+      57829,
+      62171,
+      54319,
+      1929,
+      3747,
+      23340647
+    ],
+    "all": [
+      120000,
+      57829,
+      62171,
+      48103,
+      1707,
+      17151,
+      27291290
+    ]
+  },
+  "primary_costs": {
+    "queue": 0.30538476235971823,
+    "mix": 0.28249912103573355,
+    "matched": 0.2970373407680613,
+    "all": 0.42702108502647457
+  },
+  "primary_improvement_mix_minus_queue": -0.022885641323984678,
+  "matched_minus_queue": -0.00834742159165692,
+  "all_minus_queue": 0.12163632266675631
+}

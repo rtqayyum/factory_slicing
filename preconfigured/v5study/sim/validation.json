@@ -1,0 +1,7 @@
+{
+  "kernel_sha256": "8f9e2d84933435f1270565956244e6f9f5559136079a4e895c25d3180f5b47a4",
+  "v3_arm_seed_profile_rows_reproduced": 800,
+  "legacy_v2_local_event_array_comparisons": 80,
+  "preassigned_branch_identity_runs": 800,
+  "independent_mixed_group_checks": 8
+}

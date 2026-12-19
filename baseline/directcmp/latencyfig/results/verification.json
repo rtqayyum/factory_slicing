@@ -1,0 +1,10 @@
+{
+  "cells": 24,
+  "policy_cells": 48,
+  "seeds_per_cell": 20,
+  "presentations_per_seed": 3000,
+  "checked_all_raw_state_bounds": true,
+  "checked_full_detector_consistency": true,
+  "checked_timeouts_at_deadline": true,
+  "checked_raw_against_summary_and_paired_quantiles": true
+}

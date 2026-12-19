@@ -1,0 +1,42 @@
+{
+  "title": "manta-tiny",
+  "doi": "10.6084/m9.figshare.27934938.v3",
+  "files": [
+    {
+      "id": 50971437,
+      "name": "agriculture.tar.gz",
+      "size": 1066801017,
+      "computed_md5": "06aa66574eb406b484acf3a42d85fe84"
+    },
+    {
+      "id": 50971443,
+      "name": "electronics.tar.gz",
+      "size": 3017700269,
+      "computed_md5": "3bc37b122d173606f650af347d60be74"
+    },
+    {
+      "id": 50971434,
+      "name": "groceries.tar.gz",
+      "size": 1031464480,
+      "computed_md5": "58ccbaaf0c85e9e7d4190eb0fffcc513"
+    },
+    {
+      "id": 50971446,
+      "name": "mechanics.tar.gz",
+      "size": 3197059395,
+      "computed_md5": "8b01e374f83bf02390d50b3cb4ad96f9"
+    },
+    {
+      "id": 50973075,
+      "name": "distribution.md",
+      "size": 2513,
+      "computed_md5": "0fb01b00cee1f3df46d88b48d4bd27dd"
+    },
+    {
+      "id": 51093131,
+      "name": "medicine.tar.gz",
+      "size": 2550529514,
+      "computed_md5": "c5496baa4a983ce589fbc548259bc237"
+    }
+  ]
+}

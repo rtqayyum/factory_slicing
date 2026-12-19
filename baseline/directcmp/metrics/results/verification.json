@@ -1,0 +1,15 @@
+{
+  "paired_cells": 24,
+  "operational_rows": 48,
+  "primary_endpoints": [
+    "false_hold_change_pp",
+    "defect_pass_change_pp",
+    "bytes_saved_pct"
+  ],
+  "simultaneous_cell_endpoint_family": 72,
+  "nonconstant_cell_endpoints": 68,
+  "paired_seed_count": 20,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261218,
+  "critical_value": 3.2449864322748705
+}

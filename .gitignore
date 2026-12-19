@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.o
+rebuilt-*/
+rerun*/
+.DS_Store
+*.tex
+*.bib
+*.pdf
+*.aux
+*.blg
+*.bbl

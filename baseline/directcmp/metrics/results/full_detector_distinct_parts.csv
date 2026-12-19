@@ -1,0 +1,3 @@
+cohort,cutoff,distinct_good,distinct_defective,true_negative_good_released,false_positive_good_held,true_positive_defective_held,false_negative_defective_released,full_evidence_false_hold_pct,full_evidence_defect_pass_pct,hold_precision_pct,hold_recall_pct,hold_F1_pct,balanced_accuracy_pct
+MANTA,12,6851,751,3764,3087,719,32,45.0591155,4.26098535,18.8912244,95.7390146,31.5558481,75.3399496
+Real-IAD,615,1838,1956,1786,52,1885,71,2.82916213,3.62985685,97.3154362,96.3701431,96.8404829,96.7704905

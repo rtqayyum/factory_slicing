@@ -1,0 +1,74 @@
+{
+  "primary": "Real-IAD, 1100 parts/s, 20 ms, both starts local, J_mix minus J_queue",
+  "traffic_seeds": [
+    740000,
+    740001,
+    740002,
+    740003,
+    740004,
+    740005,
+    740006,
+    740007,
+    740008,
+    740009,
+    740010,
+    740011,
+    740012,
+    740013,
+    740014,
+    740015,
+    740016,
+    740017,
+    740018,
+    740019,
+    740020,
+    740021,
+    740022,
+    740023,
+    740024,
+    740025,
+    740026,
+    740027,
+    740028,
+    740029,
+    740030,
+    740031,
+    740032,
+    740033,
+    740034,
+    740035,
+    740036,
+    740037,
+    740038,
+    740039
+  ],
+  "bootstrap_draws": 10000,
+  "bootstrap_rng_seed": 9051941,
+  "confidence_scope": "Paired traffic-seed resampling conditional on the previously used held-out image pool and frozen policies; dates, factories and detector refits are not sampled.",
+  "local_cost_family_n": 12,
+  "max_standardized_deviation_q95": 2.3827940906610214,
+  "exact_constant_family_members": 9,
+  "local_family_favors_queue": 0,
+  "local_family_favors_mix": 1,
+  "selected_mix_development_qualified_cells": 12,
+  "test_limits_by_role": {
+    "all": {
+      "both": 12,
+      "escape_exceeded": 0
+    },
+    "matched": {
+      "both": 10,
+      "escape_exceeded": 2
+    },
+    "mix": {
+      "both": 10,
+      "escape_exceeded": 2
+    },
+    "queue": {
+      "both": 10,
+      "escape_exceeded": 2
+    }
+  },
+  "test_counts_sha256": "e825383760943b192c9802a5d3bc5d1a6954b1a86d606d581075b27461e3f509",
+  "design_sha256": "eeed687f9b08aff80d79381498a8592d6aefa6545c8d7fc176a4ac6d5e56e51a"
+}

@@ -1,0 +1,19 @@
+{
+  "input_checks": {
+    "MANTA": {
+      "unique_parts": 7602,
+      "products": 38,
+      "intact": 6851,
+      "cutoff": 12
+    },
+    "Real-IAD": {
+      "unique_parts": 3794,
+      "products": 15,
+      "intact": 1838,
+      "cutoff": 615
+    }
+  },
+  "raw_files_verified": 24,
+  "event_arrays_verified": 216,
+  "numerical_result_files_verified": 24
+}

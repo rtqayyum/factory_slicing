@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "6f5941fad1946131920afdaf18ed797426e5a77d27f164538c8bc6c78d2967cf",
+  "ablation_script_sha256": "7722c3779ecda8652cd5d05884703f41dc28b108432237ebe29e64c4beb889a3",
+  "engine_source_sha256": "5790347ab37c347451626b516d03262695fbfeaaae098296cea84f347217a0e6",
+  "trace_source_sha256": "794e0850bd14647263fdad29ecd29293f6ed09ef4056d3184c9c767c25462c21",
+  "archive_counts_sha256": "d0cc345d097f8447e23bb355d35acc92f6ecb49582161eef651886c7f16f5c16",
+  "output_sha256": "f001635383ee6df126ffb363a8cb4f6e6755fa10ffa39debd3f76ca494abb19f",
+  "rows": 2880,
+  "reproduced_seed_arm_rows": 1920,
+  "counters_compared_per_row": 10,
+  "raw_source_sha256": {
+    "results/schedules.csv": "6e89625afcadd0f785809823e7a44ebce15f91540b9750151ea72c3f61dc0cc7",
+    "results/runtime.csv.gz": "7240db942b577b61f9c308463828072c83b9686ae230012e6921ee62a0cdb555",
+    "results/predictions.csv.gz": "0d8eed1e256471c098a228f33990cb0940365d2d4b36000a285734ec2fe8544b",
+    "realiad/results/schedules.csv": "e11ffe88d4b1cfa948a672978a37ac2f440569c0ff7118d6c9d51b66866e5134",
+    "realiad/results/runtime.csv.gz": "8196ac54de4f85b223d2dca71eee66946bea8455016a0a3289d52a5072b9d2d5",
+    "realiad/results/predictions.csv.gz": "17e977d1aae8a1542db13f2763268c0f715c283f3d4d6fa6e86609fd5fe55d4a"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "cohort": "Real-IAD",
+  "rate": 1100,
+  "deadline_ms": 20,
+  "local_starts": true,
+  "live": "greedy_free_30",
+  "group": "fixed",
+  "stage_probability": 0.9,
+  "frozen_choices_sha256": "eeed687f9b08aff80d79381498a8592d6aefa6545c8d7fc176a4ac6d5e56e51a",
+  "image_draws": 400,
+  "image_seed": 762400,
+  "image_spawn_keys": "(draw index,) for draw index 0 through 399",
+  "traffic_seeds": [
+    760000,
+    760001,
+    760002,
+    760003,
+    760004,
+    760005,
+    760006,
+    760007,
+    760008,
+    760009,
+    760010,
+    760011
+  ],
+  "warmup_per_path": 500,
+  "scored_per_path": 2000,
+  "evaluated_parts_per_replicate": 24000,
+  "good": 11637,
+  "defective": 12363,
+  "pool_parts": 3794,
+  "number_product_label_strata": 30,
+  "scores_and_path_inputs_checked_at_draws": [
+    -1,
+    0,
+    199,
+    399
+  ],
+  "archived_legacy_fifo_trajectories_checked": 96
+}

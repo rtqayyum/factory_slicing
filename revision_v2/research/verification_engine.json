@@ -1,0 +1,7 @@
+{
+  "archived_seed_schedule_records": 960,
+  "paired_action_time_byte_records": 2880000,
+  "array_comparison": "exact",
+  "adaptive_history_prefix_parts_checked": 200,
+  "unconditional_poll_and_postdecision_traffic_checked": true
+}

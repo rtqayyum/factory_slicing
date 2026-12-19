@@ -1,0 +1,5 @@
+policy,bad,presentations,parts,released,full_detector_releasable
+eager,0,1050,350,283,288
+eager,1,150,50,3,3
+staged,0,1050,350,270,288
+staged,1,150,50,3,3

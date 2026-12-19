@@ -1,0 +1,13 @@
+{
+  "arm_seed_records_matching_archive": 960,
+  "counters_matched_per_record": 10,
+  "conditions": 24,
+  "paired_presentations": 1440000,
+  "engine_sha256": "c238a5f274bc103b30df69452784cf96539febf1576be3741bd758a1d67e3662",
+  "inputs_sha256": {
+    "MANTA.npz": "5147d764d56ed22369a3e432f0bc3f4c3a08b16ef4066d63afa511ac74066929",
+    "Real-IAD.npz": "f0f7f827fd6d16b21d7386055a00c22546c6d2b9032824ff2e8d1e2843f75d82",
+    "archive_counts.csv.gz": "d371f540c78f604af7708298cdf9d3a9068db9a58d3974827d917b1605c132a4",
+    "archive_digests.json": "f4ba925c5951a17ab7836ebb489af0f48de8861fed1396a225e58c6b31cf4489"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "project_url": "https://realiad4ad.github.io/Real-IAD/",
+  "exact_url_recorded_in_original_recipe": "https://huggingface.co/datasets/AnshikaSwaroop/real-iad-15-category/resolve/56fce9e33ba5212ff6728ffebb868da4119d50ac/RealIAD_15_Category.zip",
+  "archive_bytes_recorded_in_recipe": 8471640672,
+  "archive_sha256_recorded_in_recipe": "89d8f29b2ab77b602f5b1afbaabf3ad7438e7b6b5600d23616e59f5c28430e1f",
+  "upstream_script_sha256": {
+    "features.py": "b847c191277183179a1e0bc2a8a6c87e9e62e3226ae8dc1055d681fcd15c17f4",
+    "fit.py": "4c614acd0a595223edfbd026c01bd74cfed304d997ec15dec56ed531d1556db3",
+    "bench.py": "af63f9b0892b8c8ac1086e44b5acf9e5cffdab3c66c4f7b82c1331e158bd4646"
+  },
+  "study_source_archive_sha256": "20eda8ab0aea26ee853f482b1dd893defcdc39e70a51f439ab111936ed22c252",
+  "native_predictions_sha256": "1c4afd2ad092dda44bd2511ff3953574ad97d7008b3fcc634ca4f2883ce44f93",
+  "design_timings_sha256": "802af61cedc836a0a4d0f626d25c4907d51bd9f89d9974ed2979299d5e4f621b",
+  "products": [
+    "audiojack",
+    "button_battery",
+    "end_cap",
+    "fire_hood",
+    "mounts",
+    "pcb",
+    "porcelain_doll",
+    "switch",
+    "terminalblock",
+    "toothbrush",
+    "transistor1",
+    "u_block",
+    "usb",
+    "vcpill",
+    "wooden_beads"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "real_iad_candidate_cells": 180,
+  "guard_selections_and_archived_controls": 120,
+  "guard_heldout_comparisons": 240,
+  "simultaneous_bootstrap_draws": 10000,
+  "critical_value": 3.4869564822724253,
+  "frontier_points": 360,
+  "weight_intervals": 29,
+  "weight_example_arms": 4,
+  "dispatch_arm_seed_records": 800,
+  "dispatch_comparison_endpoints": 280
+}

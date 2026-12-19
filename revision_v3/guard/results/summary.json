@@ -1,0 +1,114 @@
+{
+  "development_seed_range": [
+    310000,
+    310047
+  ],
+  "bootstrap_resamples": 10000,
+  "one_sided_max_critical": 3.4869564822724253,
+  "test_seed_ranges": {
+    "primary": [
+      0,
+      19
+    ],
+    "fresh": [
+      320000,
+      320019
+    ]
+  },
+  "design_ceilings": {
+    "MANTA": 0.49488893112674126,
+    "Real-IAD": 0.9720326372043635
+  },
+  "summary": [
+    {
+      "stage": "fresh",
+      "screen": "archived_point",
+      "library": "full",
+      "admitted": 12,
+      "pass_frozen": 10,
+      "pass_test_relative": 11,
+      "switches": 2
+    },
+    {
+      "stage": "fresh",
+      "screen": "bound",
+      "library": "full",
+      "admitted": 12,
+      "pass_frozen": 10,
+      "pass_test_relative": 12,
+      "switches": 2
+    },
+    {
+      "stage": "fresh",
+      "screen": "bound",
+      "library": "static",
+      "admitted": 12,
+      "pass_frozen": 11,
+      "pass_test_relative": 12,
+      "switches": 0
+    },
+    {
+      "stage": "fresh",
+      "screen": "point",
+      "library": "full",
+      "admitted": 12,
+      "pass_frozen": 10,
+      "pass_test_relative": 12,
+      "switches": 2
+    },
+    {
+      "stage": "fresh",
+      "screen": "point",
+      "library": "static",
+      "admitted": 12,
+      "pass_frozen": 11,
+      "pass_test_relative": 12,
+      "switches": 0
+    },
+    {
+      "stage": "primary",
+      "screen": "archived_point",
+      "library": "full",
+      "admitted": 12,
+      "pass_frozen": 8,
+      "pass_test_relative": 10,
+      "switches": 2
+    },
+    {
+      "stage": "primary",
+      "screen": "bound",
+      "library": "full",
+      "admitted": 12,
+      "pass_frozen": 10,
+      "pass_test_relative": 11,
+      "switches": 2
+    },
+    {
+      "stage": "primary",
+      "screen": "bound",
+      "library": "static",
+      "admitted": 12,
+      "pass_frozen": 11,
+      "pass_test_relative": 11,
+      "switches": 0
+    },
+    {
+      "stage": "primary",
+      "screen": "point",
+      "library": "full",
+      "admitted": 12,
+      "pass_frozen": 10,
+      "pass_test_relative": 11,
+      "switches": 2
+    },
+    {
+      "stage": "primary",
+      "screen": "point",
+      "library": "static",
+      "admitted": 12,
+      "pass_frozen": 11,
+      "pass_test_relative": 11,
+      "switches": 0
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+-r ../../requirements.txt
+scikit-learn==1.8.0
+opencv-python-headless==5.1.0.95
+joblib==1.5.3
+threadpoolctl==3.6.0

@@ -1,0 +1,8 @@
+{
+  "archived_1pct_rows_matched": 768,
+  "original_vs_shuffled_checks": 1536,
+  "paired_simulation_seeds": 24,
+  "panels": 97,
+  "min_interpanel_gap_ms": 24000.0,
+  "largest_deadline_ms": 20
+}

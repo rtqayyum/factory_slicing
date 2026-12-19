@@ -1,0 +1,31 @@
+{
+  "architecture": "x86_64",
+  "kernel": "6.18.64",
+  "cpu_visible": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "start": "station submits request for already encoded captured JPEGs",
+  "deadline_ms": 10,
+  "frame_overhead_B_per_request": 5,
+  "reply_overhead_B": 8,
+  "model_sha256": {
+    "coffee_beans_0_boost.joblib": "30145de44ceba47cee89715f25da14008c0017ae31adffae266f8d4ccfeb0c77",
+    "coffee_beans_1_boost.joblib": "7a3f0b328140622046237f58aaa85ef16bde841242b8ca87ad811ea232a4de8b",
+    "coffee_beans_2_boost.joblib": "48506c8044b9339f9fb34482d2407b51999db98ea2f2bb94a60c787a3723c7bb",
+    "coffee_beans_3_boost.joblib": "b04c6c70865fc20ea9c91a681b168ef461ba3a0adc14849a2b6e25a9ebacddba",
+    "coffee_beans_4_boost.joblib": "e374473cc82b7fa996e0bfdaf1c6d585abcc6ee94991e38cbdaa8779d9108e06",
+    "goji_berries_0_boost.joblib": "62b47f6ffb5f6bbbab9409435636f6b24a0540c74aa78b35e46101cf5b8d9458",
+    "goji_berries_1_boost.joblib": "3eabdb44bc5e1a4df8b337acf526397fcb43628c3eec1553d3c7c1327ff519f1",
+    "goji_berries_2_boost.joblib": "4fba64b70f95eecb6196b4a0997a7ad4b052929fe286468db075f091f72eef97",
+    "goji_berries_3_boost.joblib": "be0084f0eaa3438c7d51e6651efbb09ac1b52a9a7a5a3786cbcc8723ceeb6eda",
+    "goji_berries_4_boost.joblib": "21e9ff5aecb487f299018e3be5d38cdf1681301cd75c6e60abe9f2a2df48d56e"
+  }
+}
